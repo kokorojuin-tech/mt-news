@@ -4,8 +4,6 @@ description: "한 글자 안의 세 겹 기운, 태어난 달이 으뜸인 까�
 category: column
 author: 서현배 칼럼리스트
 tags: [명리학, 지장간, 월령, 월지, 통근, 투출, 사주, 칼럼]
-image: /assets/img/2026-12/myeongrihak-6-header.jpg
-image_caption: "열두 지지가 품은 천간과 한 달 30일의 배분 (개념도)"
 lang: ko
 ---
 
