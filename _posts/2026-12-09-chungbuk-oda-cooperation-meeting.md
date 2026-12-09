@@ -2,8 +2,9 @@
 title: "충북 ODA 18건 중 13건 대학 참여…충북국제개발협력센터, 도내 기업·대학과 사업 진출 협의"
 description: "충북국제개발협력센터와 청주대·충북대, 민간기업 관계자들이 12월 4일 청주에서 만나 충북지역 ODA 추진 현황을 공유하고 보건·의료 등 신규 사업 진출 방안을 논의했다."
 category: policy
+author: 장혜연 기자
 tags: [ODA, 충북, 국제개발협력, KOICA, 청주대, 충북대, 보건의료, 몽골, 캄보디아]
-image: /assets/img/2026-12/chungbuk-oda-meeting.jpg
+image: /assets/img/2026-11/chungbuk-oda-meeting.jpg
 image_caption: "충북지역 국제개발협력 협의에 참석한 관계자들이 청주 엔포드 호텔에서 기념촬영을 하고 있다."
 lang: ko
 ---
